@@ -110,6 +110,15 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { month: 'short', year: '
 	.panel-items a { overflow-wrap: anywhere; min-width: 0; }
 	.panel-all { flex-shrink: 0; margin-top: auto; align-self: flex-start; font-size: 0.95rem; }
 
+	/* global.css turns every transition off under Reduce Motion, and the hover then snaps open.
+	   The deck keeps its own transitions there. They are short and move a few pixels at most. */
+	@media (prefers-reduced-motion: reduce) {
+		.panel { transition: flex 496ms cubic-bezier(0.32, 0.72, 0, 1), transform 496ms cubic-bezier(0.32, 0.72, 0, 1), background-color 320ms ease !important; }
+		.panel-draw { transition: transform 400ms cubic-bezier(0.32, 0.72, 0, 1), opacity 256ms ease !important; }
+		.panel-body { transition: opacity 288ms ease, transform 496ms cubic-bezier(0.32, 0.72, 0, 1) !important; }
+		:where(.deck:not(:has(.panel:focus-within))) .panel:hover .panel-body, .panel:focus-within .panel-body { transition-delay: 128ms !important; }
+	}
+
 	@media (hover: none), (max-width: 900px) {
 		.deck { flex-direction: column; flex: none; height: auto; min-height: 0; container-type: normal; }
 		.panel { width: 100%; flex: none; height: auto; transform: none; grid-template-columns: 1fr; background: var(--paper); }
