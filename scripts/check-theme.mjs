@@ -22,7 +22,7 @@ for (const blocked of [false, true]) for (const reduced of [false, true]) for (c
 	vm.runInContext(bootstrap, context);
 	vm.runInContext(toggle, context);
 	assert.equal(root.dataset.theme, 'dark');
-	assert.equal(classes.has('px-wait'), !reduced && entry === 'top', 'Only a fresh top entry with normal motion hides text for the entrance.');
+	assert.equal(classes.has('px-wait'), entry === 'top', 'Only a fresh top entry hides text for the entrance.');
 	clicked();
 	assert.equal(root.dataset.theme, 'light');
 	assert.equal(label, 'Switch to dark mode');

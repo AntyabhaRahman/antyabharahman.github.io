@@ -270,7 +270,12 @@ function lightUp() {
 	if (!html.classList.contains('px-wait')) return;
 	const motion = matchMedia('(prefers-reduced-motion: reduce)');
 	// Fragment scrolling may settle after fonts load; never sample a fragment entry.
-	if (motion.matches || scrollX || scrollY || location.hash) return html.classList.remove('px-wait');
+	if (scrollX || scrollY || location.hash) return html.classList.remove('px-wait');
+	// Reduce Motion gets no sweep. The page still waits for its fonts, then fades in without movement.
+	if (motion.matches) {
+		html.classList.add('px-fade');
+		return html.classList.remove('px-wait');
+	}
 	// px-wait stays on through the sampling pass. Layout and canvas drawing do not need the text
 	// to be visible, and the marks that fade in at the end must never see a frame without a class.
 	// A hidden host, such as a deck body at rest on desktop, gets no cells. Its text would

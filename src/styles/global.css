@@ -122,6 +122,16 @@ a { color: inherit; text-decoration: none; }
 .u:hover, .prose a:hover, .u:focus-visible, .prose a:focus-visible { text-decoration-color: var(--ink); color: var(--ink); }
 .prose a, .page-lede a { text-decoration: underline; text-underline-offset: 0.18em; background-image: none; transition: text-decoration-color 256ms ease, color 160ms; }
 .px-wait [data-px], .px-wait [data-px-border] { visibility: hidden; }
+/* The field and the card surfaces fade in under the sweep. Without this they cut in on one
+   frame, and on a slow load the field sits alone on blank paper before the cards appear. */
+.px-wait canvas.pf { opacity: 0; }
+canvas.pf { transition: opacity 560ms ease-out; }
+.px-live [data-px-border] { animation: px-fade-in 320ms ease-out backwards; }
+/* Reduce Motion and the 3 s safety net in theme-init reveal the page without the sweep. A plain
+   fade still replaces the cut; it has no movement, so it stays on under Reduce Motion below. */
+.px-fade :is([data-px], [data-px-border], canvas.pf, .theme-toggle svg, .note svg) { animation: px-fade-in 400ms ease-out backwards; }
+/* No end keyframe: each element fades up to its own opacity, and none is held after the fade. */
+@keyframes px-fade-in { from { opacity: 0; } }
 /* Arrows share the text raster. Decorations fade during the crossover; underlines follow it. */
 .px-live .note svg { transition: none; }
 .px-live .u { text-decoration-color: transparent; }
@@ -257,4 +267,5 @@ canvas.pf { display: block; pointer-events: none; opacity: var(--pf-opacity, 0.8
 @media (prefers-reduced-motion: reduce) {
 	*, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 	::view-transition-group(root), ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+	.px-fade :is([data-px], [data-px-border], canvas.pf, .theme-toggle svg, .note svg) { animation: px-fade-in 400ms ease-out backwards !important; }
 }

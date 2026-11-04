@@ -107,9 +107,12 @@ vm.runInContext(`const SWEEP = 256, JITTER = 72, RAMP = 160; ${delays}`, timing)
 assert.equal(border.delay[0], border.delay[1], 'Border extent must not delay its crossover.');
 assert.equal(border.ready, 160);
 
-const reduced = vm.createContext({document:{createElement:()=>({getContext:()=>({})}),documentElement:{classList:{contains:()=>true,remove(){}}},readyState:'complete'},performance:{getEntriesByType:()=>[{type:'back_forward'}]},matchMedia:()=>({matches:true})});
+const reducedClasses = new Set(['px-wait']);
+const reduced = vm.createContext({document:{createElement:()=>({getContext:()=>({})}),documentElement:{classList:{contains:c=>reducedClasses.has(c),add:c=>reducedClasses.add(c),remove:c=>reducedClasses.delete(c)}},readyState:'complete'},performance:{getEntriesByType:()=>[{type:'back_forward'}]},location:{hash:''},scrollX:0,scrollY:0,matchMedia:()=>({matches:true})});
 vm.runInContext(source, reduced);
+reducedClasses.add('px-wait');
 vm.runInContext('lightUp()', reduced); // No rasterization or animation APIs needed with reduced motion.
+assert.deepEqual([...reducedClasses], ['px-fade'], 'Reduce Motion reveals with a plain fade instead of the sweep.');
 
 // Fonts may delay startup until the browser has restored a reload's scroll offset.
 for (const type of ['navigate', 'reload']) {

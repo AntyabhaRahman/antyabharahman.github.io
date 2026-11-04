@@ -30,9 +30,9 @@ const nav = [
 		{/* Runs before paint: sets the theme so the page never flashes the wrong one, and hides the text
 		    under px-wait so the entrance draws first. The module removes px-wait; a 3 s timer is the
 		    safety net if it fails. The inline source is hashed for CSP at build time. */}
-		{/* The same two rules as in global.css. Inline, they hold before the stylesheet arrives,
-		    so WebKit never paints the marks for one frame. */}
-		<style is:inline>.px-wait [data-px],.px-wait [data-px-border]{visibility:hidden}.px-wait .nav a[aria-current]::before,.px-wait .panel-draw,.px-wait .about-draw,.px-wait .theme-toggle svg,.px-wait .note svg{opacity:0}</style>
+		{/* The same px-wait rules as in global.css. Inline, they hold before the stylesheet arrives,
+		    so WebKit never paints the marks or the field for one frame. */}
+		<style is:inline>.px-wait [data-px],.px-wait [data-px-border]{visibility:hidden}.px-wait .nav a[aria-current]::before,.px-wait .panel-draw,.px-wait .about-draw,.px-wait .theme-toggle svg,.px-wait .note svg,.px-wait canvas.pf{opacity:0}</style>
 	</head>
 	<body>
 		<script is:inline set:html={themeInit} />
