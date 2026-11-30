@@ -14,6 +14,7 @@ export const collections = {
 			tags: z.array(z.string()).default([]),
 			note: z.string().optional(), // one margin note shown beside the post
 			draft: z.boolean().default(false), // hidden from the build, shown by the dev server
+			site: z.string().optional(), // the post is a standalone page (e.g. an interactive deck): its card links here, and no post page is built
 		}),
 	}),
 	research: defineCollection({
