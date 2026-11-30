@@ -1,0 +1,331 @@
+[
+ {
+  "key": "din103",
+  "K": "She gave",
+  "Kn": "She cleaned",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din155",
+  "K": "He let",
+  "Kn": "He ate",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din194",
+  "K": "He passed",
+  "Kn": "He opened",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din202",
+  "K": "She was playing",
+  "Kn": "She was learning",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din21",
+  "K": "He bit",
+  "Kn": "He called",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din24",
+  "K": "It blew",
+  "Kn": "It needed",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din261",
+  "K": "She stole",
+  "Kn": "She poured",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din276",
+  "K": "He took",
+  "Kn": "He changed",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din297",
+  "K": "She wore",
+  "Kn": "She watched",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din39",
+  "K": "She carried",
+  "Kn": "She worked",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din43",
+  "K": "They liked to chew",
+  "Kn": "They liked to feed",
+  "rule_or_hand": "hand",
+  "note": "infinitive: the sentence's own 'liked to' kept, 'liked' is a context word"
+ },
+ {
+  "key": "din49",
+  "K": "He cooked",
+  "Kn": "He wore",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din61",
+  "K": "He was dancing",
+  "Kn": "He was calling",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din73",
+  "K": "He faced",
+  "Kn": "He did",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din81",
+  "K": "He was flying",
+  "Kn": "He was answering",
+  "rule_or_hand": "hand",
+  "note": "rule stops at the adverb 'only' (was only flying); adverb dropped"
+ },
+ {
+  "key": "pag139eng",
+  "K": "She flew",
+  "Kn": "She made",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "pag2eng",
+  "K": "He played",
+  "Kn": "He read",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din105",
+  "K": "She gave",
+  "Kn": "She dropped",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din122",
+  "K": "She hit",
+  "Kn": "She called",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din144",
+  "K": "He kicked",
+  "Kn": "He bought",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din207",
+  "K": "He popped",
+  "Kn": "He took",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din215",
+  "K": "He racked",
+  "Kn": "He drank",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din253",
+  "K": "She smelled",
+  "Kn": "She called",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din264",
+  "K": "He stretched",
+  "Kn": "He opened",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din270",
+  "K": "He was swinging",
+  "Kn": "He was wearing",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din45",
+  "K": "She cleared",
+  "Kn": "She watched",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din50",
+  "K": "He was cooking",
+  "Kn": "He was living",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din77",
+  "K": "He used it to feather",
+  "Kn": "He used it to meet",
+  "rule_or_hand": "hand",
+  "note": "'used the job to' is not auxiliaries; construction kept, the context noun 'the job' replaced by 'it'"
+ },
+ {
+  "key": "pag115eng",
+  "K": "She had him wrapped",
+  "Kn": "She had him smiling",
+  "rule_or_hand": "hand",
+  "note": "causative 'had him' + participle, kept whole"
+ },
+ {
+  "key": "pag140eng",
+  "K": "He beat",
+  "Kn": "He sat",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din130",
+  "K": "He hit",
+  "Kn": "He walked",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din146",
+  "K": "She kicked",
+  "Kn": "She called",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din201",
+  "K": "He played",
+  "Kn": "He called",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din256",
+  "K": "He spun",
+  "Kn": "He kissed",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din266",
+  "K": "It struck",
+  "Kn": "It covered",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din289",
+  "K": "She turned",
+  "Kn": "She changed",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din37",
+  "K": "She called",
+  "Kn": "She drove",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din40",
+  "K": "He carried",
+  "Kn": "He visited",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din48",
+  "K": "Everything was coming",
+  "Kn": "Everything was changing",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din51",
+  "K": "She was cooling",
+  "Kn": "She was writing",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din66",
+  "K": "He drew",
+  "Kn": "He laughed",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "pag132eng",
+  "K": "She followed",
+  "Kn": "She pulled",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "pag145eng",
+  "K": "He threw",
+  "Kn": "He walked",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "pag97eng",
+  "K": "It drove",
+  "Kn": "It reached",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din208",
+  "K": "He was pounding",
+  "Kn": "He was painting",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din63",
+  "K": "He did",
+  "Kn": "He lit",
+  "rule_or_hand": "rule",
+  "note": ""
+ },
+ {
+  "key": "din287",
+  "K": "He decided to toe",
+  "Kn": "He decided to eat",
+  "rule_or_hand": "hand",
+  "note": "infinitive: the sentence's own 'decided to' kept, 'decided' is a context word"
+ }
+]

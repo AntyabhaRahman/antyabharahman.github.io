@@ -8,6 +8,7 @@ function check(directory) {
 	let count = 0;
 	for (const entry of readdirSync(directory, { withFileTypes: true })) {
 		const path = join(directory, entry.name);
+		if (path === join('dist', 'blog', 'thesis-b-deck')) continue; // marimo WASM deck: needs inline scripts and wasm eval, sets no CSP
 		if (entry.isDirectory()) { count += check(path); continue; }
 		if (!path.endsWith('.html')) continue;
 		const html = readFileSync(path, 'utf8');

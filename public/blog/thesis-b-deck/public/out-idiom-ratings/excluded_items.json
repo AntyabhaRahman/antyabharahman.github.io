@@ -1,0 +1,62 @@
+[
+ {
+  "key": "din5",
+  "idiom": "armed to the teeth",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "din46",
+  "idiom": "jumped on the bandwagon",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "din47",
+  "idiom": "climbing the walls",
+  "reason": "naturalness below 4 + paraphrase not the same"
+ },
+ {
+  "key": "din71",
+  "idiom": "ate his words",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "din114",
+  "idiom": "have a screw loose",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "din118",
+  "idiom": "got cold feet",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "din152",
+  "idiom": "left them high and dry",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "din204",
+  "idiom": "played the game",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "din248",
+  "idiom": "showed the flag",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "pag32eng",
+  "idiom": "counted sheep",
+  "reason": "paraphrase not the same"
+ },
+ {
+  "key": "pag43eng",
+  "idiom": "hung on her lips",
+  "reason": "naturalness below 4"
+ },
+ {
+  "key": "pag49eng",
+  "idiom": "the last straw",
+  "reason": "naturalness below 4"
+ }
+]

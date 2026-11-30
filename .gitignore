@@ -12,3 +12,6 @@ dist/
 # Keep the private resume out of the repository and public assets.
 /Resume copy.pdf
 /public/cv.pdf
+
+# The Thesis B deck (marimo WASM export) ships its own PNG assets.
+!public/blog/thesis-b-deck/**
