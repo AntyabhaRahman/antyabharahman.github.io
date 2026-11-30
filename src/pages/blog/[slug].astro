@@ -11,7 +11,7 @@ import katexMath from 'katex/dist/fonts/KaTeX_Math-Italic.woff2?url';
 import katexSize1 from 'katex/dist/fonts/KaTeX_Size1-Regular.woff2?url';
 import katexSize2 from 'katex/dist/fonts/KaTeX_Size2-Regular.woff2?url';
 export async function getStaticPaths() {
-	return (await getCollection('blog', published)).map((p) => ({ params: { slug: p.id }, props: { post: p } }));
+	return (await getCollection('blog', published)).filter((p) => !p.data.site).map((p) => ({ params: { slug: p.id }, props: { post: p } }));
 }
 const { post } = Astro.props;
 const { Content } = await render(post);

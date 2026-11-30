@@ -13,7 +13,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
 		<ol class="list">
 			{posts.map((p) => (
 				<li class="card rough" data-px data-px-border>
-					<h2><a class="u" href={`/blog/${p.id}/`}>{p.data.title}</a></h2>
+					<h2><a class="u" href={p.data.site ?? `/blog/${p.id}/`}>{p.data.title}</a></h2>
 					<p class="muted" style="margin:0">{p.data.description}</p>
 					<div class="meta">
 						<span class="hand">{fmt(p.data.date)}</span>

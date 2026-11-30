@@ -14,4 +14,4 @@ dist/
 /public/cv.pdf
 
 # The Thesis B deck (marimo WASM export) ships its own PNG assets.
-!public/blog/thesis-b-deck/**
+!public/blog/thesis-b/**
