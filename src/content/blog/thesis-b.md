@@ -1,6 +1,6 @@
 ---
-title: "Thesis B: do language models plan ahead?"
-description: Evidence from idioms. An interactive notebook from my Thesis B update.
+title: "Do models plan ahead?"
+description: Evidence from idioms. An interactive notebook.
 date: 2026-11-30
 tags: ["Mech Interp"]
 site: /blog/thesis-b/
