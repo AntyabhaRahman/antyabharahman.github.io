@@ -23,6 +23,7 @@ export const collections = {
 			title: z.string(),
 			authors: z.array(z.string()),
 			venue: z.string(),
+			venueShort: z.string().optional(), // shown instead of the date on the homepage card, e.g. "NeurIPS 2026"
 			date: z.coerce.date(),
 			description: z.string(),
 			pdf: z.string().url().optional(),

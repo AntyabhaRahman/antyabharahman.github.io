@@ -1,6 +1,6 @@
 ---
 // Three tall paper panels. A hover or focus widens one panel and reveals its newest items. skiper35 style.
-interface Item { href: string; title: string; date: Date; }
+interface Item { href: string; title: string; date: Date; label?: string; }
 interface Panel { href: string; title: string; blurb: string; items: Item[]; count: number; }
 // Ink drawings, one per sheet: a cube with a face, a page with a pencil, a flask. The hatch layer
 // shades one surface in each: the side of the cube, the folded corner, the liquid. Hatch lines run
@@ -39,7 +39,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { month: 'short', year: '
 					{p.items.map((it) => (
 						<li>
 							<a class="u" href={it.href}>{it.title}</a>
-							<span class="hand">{fmt(it.date)}</span>
+							<span class="hand">{it.label ?? fmt(it.date)}</span>
 						</li>
 					))}
 				</ol>

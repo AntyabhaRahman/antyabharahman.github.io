@@ -2,6 +2,7 @@
 title: "Probing the origins of reasoning performance: Representational quality for mathematical problem-solving in RL vs SFT finetuned models"
 authors: ["Antyabha Rahman", "Akshaj Gurugubelli", "Omar Ankit", "Kevin Zhu", "Aishwarya Balwani"]
 venue: AAAI 2026 Workshop on XAI4Science
+venueShort: AAAI 2026
 date: 2026-07-28
 description: Investigating how reinforcement learning and supervised fine-tuning shape internal representations for mathematical reasoning.
 openreview: https://openreview.net/forum?id=6bdhxhvBLd
