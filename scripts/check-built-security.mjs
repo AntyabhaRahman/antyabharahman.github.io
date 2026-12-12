@@ -14,7 +14,8 @@ function check(directory) {
 		const html = readFileSync(path, 'utf8');
 		const policy = html.match(/http-equiv="content-security-policy" content="([^"]+)"/)?.[1];
 		assert.ok(policy, `${path}: missing CSP`);
-		assert.ok(html.indexOf('http-equiv="content-security-policy"') < html.indexOf('<script'), `${path}: CSP must precede scripts`);
+		const firstScript = html.indexOf('<script');
+		assert.ok(firstScript < 0 || html.indexOf('http-equiv="content-security-policy"') < firstScript, `${path}: CSP must precede scripts`);
 		const scripts = policy.match(/(?:^|;)\s*script-src\s+([^;]+)/)?.[1];
 		assert.ok(scripts && !scripts.includes('unsafe-inline') && !scripts.includes('unsafe-eval'), `${path}: unsafe scripts`);
 		for (const [, attrs, body] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) {
